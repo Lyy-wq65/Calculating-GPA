@@ -1,0 +1,30 @@
+def calculate_gpa():
+  total_points= 0
+  total_credits= 0
+  print("Calculating GPA")
+  print("Say \"stop\" to quit the process")
+  
+  while True:
+    subject= input("Which class do you take?")
+    if subject.lower()="stop"
+      break
+    try:
+      credits = float(input("How many credits does it has?")
+      points= float(input("What's your grade?")
+    except ValueError:
+      print("Please enter valid number")
+  if total_credits=0
+    print("you have no credits!")
+  else:
+  gpa= total_points/total_credits
+  print(f'''This is your unweighted GPA {gpa}''')
+
+def converted_grade(grade letter):
+  mapping={
+    'A':4.0 'B+': 3.5 'B': 3.0
+    'C':2.0 'D': 1.0 'F':0.0
+  }
+  return mapping.get(grade_letter.upper(),0.0)
+
+
+calculate_gpa
